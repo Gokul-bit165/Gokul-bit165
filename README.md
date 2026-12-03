@@ -23,6 +23,8 @@ Most of what I build sits where models meet real software:
 ## <img src="assets/stickers/rocket.png" width="34" align="absmiddle" alt=""> Selected work
 
 ### MetroVoice AI · voice-first clinical consultation
+<p align="center"><img src="assets/projects/metrovoice.gif" width="640" alt="MetroVoice AI screens: live voice dictation, consultation workspace, clinical agent, doctor queue"></p>
+
 Doctors dictate; the system produces structured clinical records. A GPU speech pipeline (Silero VAD → DeepFilterNet3 → ECAPA-TDNN speaker verification → Faster-Whisper large-v3 → Qwen2.5-3B correction) feeds SOAP-note generation, voice-triggered prescriptions with allergy checks, and a clinical agent that answers over a patient's own history through **patient-isolated ChromaDB collections**. Includes a VRAM budget and model load order so the stack fits one consumer GPU.<br>
 `FastAPI` `Next.js` `PostgreSQL` `ChromaDB` `Faster-Whisper` `Qwen2.5` `Docker` · Prototype, not clinically validated · [Repository →](https://github.com/Gokul-bit165/AI-Voice-Hospital-Consultation-System)
 
@@ -30,23 +32,27 @@ Doctors dictate; the system produces structured clinical records. A GPU speech p
 Grades HTML/CSS/JS challenges by how they're built and how they render. A **structural pipeline** (JSDOM, signature-based node matching, Levenshtein text tolerance) runs beside a **visual pipeline** (Puppeteer screenshots diffed against a golden master with Pixelmatch), and the two scores are merged. Queue-backed evaluation workers, timed test sessions, and integrity checks for full-screen exits, tab switches and copy/paste.<br>
 `Node.js` `Express` `React` `Vite` `MySQL` `Puppeteer` `JSDOM` `Docker Compose` · [Repository →](https://github.com/Gokul-bit165/Assessment)
 
-### TDIS · wildfire ignition forecasting
-Daily wildfire-ignition probability for Texas: NOAA HRRR forecast features → calibrated XGBoost ensemble → 2,556 H3 hexagons per run, served by a FastAPI service into PostgreSQL and rendered as a map layer in a React portal. Reproduces the published Rev3 model (test AUC-ROC 0.7525 vs. 0.7527 published) on held-out years, and runs as a scheduled Azure Container Apps job.<br>
-`Python` `XGBoost` `FastAPI` `PostgreSQL` `React` `H3` `Azure` · Built with a collaborator · [Repository →](https://github.com/Gokul-bit165/tdis-ML)
-
 ### Release-evidence platform for LLM apps
+<p align="center"><img src="assets/projects/qe.gif" width="640" alt="Release-evidence platform screens: release verdict report and adversarial security tests"></p>
+
 Pre-release verification for LLM applications: agents propose risks and tests; deterministic code executes, measures and decides. Covers grounding checks, adversarial tests, a failure taxonomy and a release recommendation, with every number written to a **hash-chained ledger**. Typed with `mypy --strict`, with a large offline test suite.<br>
 `Python` `Multi-agent` `pytest` `mypy` · Team project · [Repository →](https://github.com/Gokul-bit165/Reimagining-Quality-Engineering-for-LLM-Enabled-Systems)
 
 ### ScoutingFeed · football analytics from broadcast video
+<p align="center"><img src="assets/projects/scoutingfeed.gif" width="640" alt="ScoutingFeed output: tracked players on broadcast footage, team heatmaps, precision-recall curve"></p>
+
 Turns match footage into tactical data: a custom-trained YOLO11m detector (validation mAP50 0.873), ByteTrack identities, K-Means kit clustering for team assignment, RANSAC homography onto a 105 × 68 m pitch, and a Kalman filter to carry the ball through occlusions. Outputs possession, passes, heatmaps and distance covered.<br>
 `PyTorch` `YOLO11` `OpenCV` `ByteTrack` · [Repository →](https://github.com/Gokul-bit165/Football_tracking_system)
 
 ### Loom AI · textile manufacturing intelligence
+<p align="center"><img src="assets/projects/loom.gif" width="640" alt="Loom AI screens: executive overview, loom performance, root-cause analysis"></p>
+
 Decision support for weaving and textile plant managers, built on one rule: every business number traces back to a source factory log. Validated ingestion into PostgreSQL, deterministic pandas analytics for production vs. target, downtime and revenue, and an LLM layer that only explains results and never computes them. Live machine-data integration is planned, not built.<br>
 `FastAPI` `PostgreSQL` `Alembic` `pandas` `Next.js` `pytest` · [Repository →](https://github.com/Gokul-bit165/Loom-AI)
 
 ### CARTGUARD · browser agent for small-business purchasing
+<p align="center"><img src="assets/projects/cartguard.gif" width="640" alt="CARTGUARD screens: savings dashboard, practice-shop search, cart with traps, checkout"></p>
+
 Agentware 2026, Browser Agent track. Reads supplier sites that have no API, compares true order cost, fills carts in practice shops and re-reads them to catch pre-ticked add-ons, price changes, altered quantities and hidden prompt-injection text. Ends in a proof pack and replayable action trail, and **never places an order**. Team project: I built the name-only price search and the comparison dashboard.<br>
 `Python` `Playwright` `Next.js` `Ollama` `Docker` · [Repository →](https://github.com/Gokul-bit165/CardGuard)
 
