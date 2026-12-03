@@ -117,6 +117,8 @@ Agentware 2026, Browser Agent track. Reads supplier sites that have no API, comp
 
 </div>
 
+<p align="center"><img src="assets/tech-banner.png" width="100%" alt="Decorative banner of developer tool logos on a circuit-board background"></p>
+
 ## <img src="assets/stickers/link.png" width="34" align="absmiddle" alt=""> Let's build something
 
 Open to AI engineering, ML and full-stack internships, and to teams building agentic products. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/gokul-v-92bbb5329/) or [email](mailto:gokul9942786@gmail.com).
